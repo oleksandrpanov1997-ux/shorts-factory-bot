@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.env
+tmp
+temp
+work
+output
+*.mp4
+*.mp3
+tests
