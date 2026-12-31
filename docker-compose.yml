@@ -1,0 +1,11 @@
+services:
+  bot:
+    build: .
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - shorts-work:/tmp/shorts-factory
+
+volumes:
+  shorts-work:
